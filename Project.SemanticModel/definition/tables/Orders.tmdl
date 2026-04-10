@@ -1,0 +1,271 @@
+table Orders
+	lineageTag: 1bc912c5-3a55-4bed-ad90-2f885873968c
+
+	column Row
+		dataType: string
+		lineageTag: 357f1be5-59c7-46fb-a37f-40daa2d0d7da
+		summarizeBy: none
+		sourceColumn: Row
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Order ID'
+		dataType: string
+		lineageTag: 7f132e23-2f36-4f51-8caf-b999c6d3ee84
+		summarizeBy: none
+		sourceColumn: Order ID
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Order Date'
+		dataType: dateTime
+		formatString: Long Date
+		lineageTag: 3bc810f6-ebdf-471c-98ec-2a0b5e77cf97
+		summarizeBy: none
+		sourceColumn: Order Date
+
+		variation Variation
+			isDefault
+			relationship: aa19fa61-5a0c-4880-8d61-cc508e7d06b0
+			defaultHierarchy: LocalDateTable_f4fde584-6415-4466-91dd-1b23c7e4995e.'Date Hierarchy'
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	column 'Ship Date'
+		dataType: dateTime
+		formatString: Long Date
+		lineageTag: 7d0b1c1a-a672-4764-bdb8-7bd1a60367fe
+		summarizeBy: none
+		sourceColumn: Ship Date
+
+		variation Variation
+			isDefault
+			relationship: 01c7deb5-677e-428d-812d-93ed71123715
+			defaultHierarchy: LocalDateTable_36b6c3bd-8c55-4075-acf5-dd6f3e881dd6.'Date Hierarchy'
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	column 'Ship Mode'
+		dataType: string
+		lineageTag: 5294145b-0dc8-4172-9afa-e98468e36264
+		summarizeBy: none
+		sourceColumn: Ship Mode
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Customer ID'
+		dataType: string
+		lineageTag: ea3c49c5-1522-4d54-a352-d02a4ff95cab
+		summarizeBy: none
+		sourceColumn: Customer ID
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Customer Name'
+		dataType: string
+		lineageTag: 8bf0f7ac-73e3-40b2-a2a1-bd2020c640c3
+		summarizeBy: none
+		sourceColumn: Customer Name
+
+		annotation SummarizationSetBy = Automatic
+
+	column Segment
+		dataType: string
+		lineageTag: 01d455d4-80d5-4d66-b9f2-3e555fad9380
+		summarizeBy: none
+		sourceColumn: Segment
+
+		annotation SummarizationSetBy = Automatic
+
+	column City
+		dataType: string
+		lineageTag: f5e4cb0f-7fb8-4164-825a-8bd679f1d872
+		summarizeBy: none
+		sourceColumn: City
+
+		annotation SummarizationSetBy = Automatic
+
+	column State
+		dataType: string
+		lineageTag: cda0f704-4a5b-4389-98ae-6c9b3c5f6fc6
+		summarizeBy: none
+		sourceColumn: State
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Global Area'
+		dataType: string
+		lineageTag: 4cc029ad-bda5-4ecd-aac3-c2c69b7cbc57
+		summarizeBy: none
+		sourceColumn: Global Area
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Postal Code'
+		dataType: string
+		lineageTag: 4649ce3b-1661-4bea-8110-41616e85ae21
+		summarizeBy: none
+		sourceColumn: Postal Code
+
+		annotation SummarizationSetBy = Automatic
+
+	column Market
+		dataType: string
+		lineageTag: 6c45cd79-43b8-4417-b46a-1820d65333dc
+		summarizeBy: none
+		sourceColumn: Market
+
+		annotation SummarizationSetBy = Automatic
+
+	column Region
+		dataType: string
+		lineageTag: fb21b05e-ca02-40cf-bda7-596db85f76f9
+		summarizeBy: none
+		sourceColumn: Region
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Product ID'
+		dataType: string
+		lineageTag: 0c269cca-4344-4aa0-a99d-895ef40384b5
+		summarizeBy: none
+		sourceColumn: Product ID
+
+		annotation SummarizationSetBy = Automatic
+
+	column Category
+		dataType: string
+		lineageTag: 026bddeb-d178-40e0-a2bd-b10d0dabb0d0
+		summarizeBy: none
+		sourceColumn: Category
+
+		annotation SummarizationSetBy = Automatic
+
+	column Sub-Category
+		dataType: string
+		lineageTag: 5463fa1b-8731-4355-b304-f130d4fce735
+		summarizeBy: none
+		sourceColumn: Sub-Category
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Product Name'
+		dataType: string
+		lineageTag: 2f45725b-ba6c-4cbd-9b20-933a765ed5bb
+		summarizeBy: none
+		sourceColumn: Product Name
+
+		annotation SummarizationSetBy = Automatic
+
+	column Sales
+		dataType: double
+		lineageTag: 20aedff6-63f9-4f9f-b681-a65f399e023d
+		summarizeBy: sum
+		sourceColumn: Sales
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column Quantity
+		dataType: int64
+		formatString: 0
+		lineageTag: 1513154e-fbfc-4d41-addd-db207eb0ae3b
+		summarizeBy: sum
+		sourceColumn: Quantity
+
+		annotation SummarizationSetBy = Automatic
+
+	column Discount
+		dataType: double
+		lineageTag: 496829ff-33bc-4413-ae33-6c4fcc7780a0
+		summarizeBy: sum
+		sourceColumn: Discount
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column Profit
+		dataType: double
+		lineageTag: c5d3c1f0-2a07-40fc-b476-a0d678477363
+		summarizeBy: sum
+		sourceColumn: Profit
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column 'Shipping Cost'
+		dataType: double
+		lineageTag: c39bd78d-60c8-4068-a84c-1b48f2b862cd
+		summarizeBy: sum
+		sourceColumn: Shipping Cost
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column 'Order Priority'
+		dataType: string
+		lineageTag: b3594a01-b762-4d53-82ef-3d318797d51b
+		summarizeBy: none
+		sourceColumn: Order Priority
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Return Status' =
+			
+			IF(
+			    COUNTROWS(
+			        FILTER(Returns, Returns[Order ID] = Orders[Order ID])
+			    ) > 0,
+			    "Returned",
+			    "Not Returned"
+			)
+		lineageTag: d0f789d1-efb3-45c5-9fbb-ec8608455d6c
+		summarizeBy: none
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Return Rate' =
+			
+			VAR ReturnedOrders =
+			    CALCULATE(
+			        DISTINCTCOUNT(Orders[Order ID]),
+			        Orders[Return Status] = "Returned"
+			    )
+			
+			VAR TotalOrders =
+			    DISTINCTCOUNT(Orders[Order ID])
+			
+			RETURN
+			DIVIDE(ReturnedOrders, TotalOrders, 0)
+		lineageTag: a609e0bd-19fd-422b-9458-6fa8d105696e
+		summarizeBy: sum
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	partition Orders = m
+		mode: import
+		source =
+				let
+				    Source = Excel.Workbook(File.Contents("C:\Users\SABA\Downloads\Orders, Returns, People.xls"), null, true),
+				    Orders1 = Source{[Name="Orders"]}[Data],
+				    #"Promoted Headers" = Table.PromoteHeaders(Orders1, [PromoteAllScalars=true]),
+				    #"Changed Type" = Table.TransformColumnTypes(#"Promoted Headers",{{"Order Date", Int64.Type}}),
+				    #"Changed Type1" = Table.TransformColumnTypes(#"Changed Type",{{"Order Date", type date}, {"Ship Date", Int64.Type}}),
+				    #"Changed Type2" = Table.TransformColumnTypes(#"Changed Type1",{{"Ship Date", type date}, {"Sales", type number}, {"Quantity", Int64.Type}, {"Discount", type number}, {"Profit", type number}, {"Shipping Cost", type number}})
+				in
+				    #"Changed Type2"
+
+	annotation PBI_ResultType = Table
+
+	annotation PBI_NavigationStepName = Navigation
+

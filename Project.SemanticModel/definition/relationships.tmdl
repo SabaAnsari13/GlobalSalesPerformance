@@ -1,0 +1,22 @@
+relationship aa19fa61-5a0c-4880-8d61-cc508e7d06b0
+	joinOnDateBehavior: datePartOnly
+	fromColumn: Orders.'Order Date'
+	toColumn: LocalDateTable_f4fde584-6415-4466-91dd-1b23c7e4995e.Date
+
+relationship 01c7deb5-677e-428d-812d-93ed71123715
+	joinOnDateBehavior: datePartOnly
+	fromColumn: Orders.'Ship Date'
+	toColumn: LocalDateTable_36b6c3bd-8c55-4075-acf5-dd6f3e881dd6.Date
+
+relationship AutoDetected_a49966ec-807a-4818-adfb-4bb9b39e27fd
+	fromColumn: Orders.Region
+	toColumn: People.Region
+
+relationship 8d44304f-fcfa-c6fb-9fbc-aee3f12a6c98
+	fromColumn: Orders.'Order ID'
+	toColumn: Orders_Dim.'Order ID'
+
+relationship eeb6ff17-a9f0-1208-b794-cb4ef6f6bd73
+	fromColumn: Returns.'Order ID'
+	toColumn: Orders_Dim.'Order ID'
+

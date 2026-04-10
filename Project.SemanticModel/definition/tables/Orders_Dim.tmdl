@@ -1,0 +1,17 @@
+table Orders_Dim
+	lineageTag: 584f57fd-d38c-45aa-810c-5c69141cda3b
+
+	column 'Order ID'
+		lineageTag: 8688b0d6-2b85-4a68-bcbd-191581ab4080
+		summarizeBy: none
+		isNameInferred
+		sourceColumn: Orders[Order ID]
+
+		annotation SummarizationSetBy = Automatic
+
+	partition Orders_Dim = calculated
+		mode: import
+		source = DISTINCT(Orders[Order ID])
+
+	annotation PBI_Id = fdcdecd6acd34347a68f8501931439b9
+
