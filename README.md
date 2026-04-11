@@ -1,5 +1,5 @@
-Global Sales Performance Dashboard (Power BI)
-Overview
+# Global Sales Performance Dashboard (Power BI)
+## Overview
 
 This project presents a comprehensive Global Sales Analysis Dashboard built using Power BI. The dashboard provides insights into sales performance, profitability, regional trends, product categories, and return impact using a retail dataset.
 
